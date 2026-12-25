@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<title>ALLTOOLS HUB — Cosmic Edition | All Your Digital Tools in One Place</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════════ LOADING SCREEN ═══════════ -->
+<div id="loader">
+  <canvas id="starfield"></canvas>
+  <div class="loader-content">
+    <div class="loader-title" id="loaderTitle"></div>
+    <div class="loader-tagline">Semua Kebutuhan Digital, Dalam Satu Tempat</div>
+    <div class="loader-progress">
+      <div class="loader-progress-bar" id="loaderBar"></div>
+    </div>
+    <div class="loader-percent" id="loaderPercent">0%</div>
+  </div>
+</div>
+
+<!-- ═══════════ LANDING PAGE ═══════════ -->
+<div id="landing">
+  <div class="landing-bg"></div>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="nav-brand">
+        <div class="brand-logo">
+          <span class="logo-icon">✦</span>
+        </div>
+        <div class="brand-text">
+          <b>ALLTOOLS HUB</b>
+          <small>COSMIC EDITION</small>
+        </div>
+      </div>
+      <div class="nav-menu">
+        <a href="#categories" class="nav-link">Kategori</a>
+        <a href="#features" class="nav-link">Fitur</a>
+        <a href="#stats" class="nav-link">Statistik</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="landThemeBtn" title="Tema">☀️</button>
+        <button class="btn-primary" id="enterAppBtn">
+          <span>Buka Aplikasi</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      <span>100+ Tools · 10 Kategori · 100% Gratis</span>
+    </div>
+    <h1 class="hero-title">
+      Semua Kebutuhan<br>
+      <span class="gradient-text">Digital</span> Dalam<br>
+      <span class="gradient-text-2">Satu Tempat</span>
+    </h1>
+    <p class="hero-desc">
+      Platform alat digital serbaguna untuk pelajar, mahasiswa, kreator, developer, dan profesional. 
+      Semua berjalan di browser Anda — cepat, aman, tanpa login.
+    </p>
+    <div class="hero-actions">
+      <button class="btn-primary btn-lg" id="heroEnterBtn">
+        <span>🚀 Mulai Sekarang</span>
+      </button>
+      <a href="#categories" class="btn-outline btn-lg">
+        <span>📂 Jelajahi Kategori</span>
+      </a>
+    </div>
+    <div class="hero-stats" id="stats">
+      <div class="hstat">
+        <div class="hstat-icon grad-cyan">⚡</div>
+        <b>100+</b>
+        <span>Tools Aktif</span>
+      </div>
+      <div class="hstat">
+        <div class="hstat-icon grad-pink">👥</div>
+        <b id="statVisitors">0</b>
+        <span>Pengunjung</span>
+      </div>
+      <div class="hstat">
+        <div class="hstat-icon grad-lime">📁</div>
+        <b>10</b>
+        <span>Kategori</span>
+      </div>
+      <div class="hstat">
+        <div class="hstat-icon grad-gold">🔒</div>
+        <b>100%</b>
+        <span>Lokal & Aman</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="section-head">
+      <div class="section-eyebrow">KATEGORI</div>
+      <h2 class="section-title">
+        Semua yang Anda <span class="gradient-text">Butuhkan</span>
+      </h2>
+      <p class="section-desc">10 kategori utama dengan total lebih dari 100 tools siap pakai.</p>
+    </div>
+    <div class="cats-grid" id="landingCats"></div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="section-head">
+      <div class="section-eyebrow">KEUNGGULAN</div>
+      <h2 class="section-title">
+        Dibangun untuk <span class="gradient-text">Produktivitas</span>
+      </h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="feat-icon grad-cyan">⚡</div>
+        <h3>100+ Tools Terintegrasi</h3>
+        <p>Dari kalkulator hingga PDF editor, semua dalam satu platform.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon grad-lime">🔒</div>
+        <h3>100% Lokal & Privat</h3>
+        <p>Data diproses di browser, tidak pernah dikirim ke server.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon grad-pink">🎨</div>
+        <h3>Desain Premium</h3>
+        <p>Antarmuka elegan dengan light/dark mode dan animasi smooth.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon grad-gold">🚀</div>
+        <h3>Kecepatan Instan</h3>
+        <p>Semua fitur bekerja real-time tanpa lag.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon grad-purple">📱</div>
+        <h3>Responsif Penuh</h3>
+        <p>Bekerja sempurna di HP, tablet, dan komputer.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon grad-cyan">💎</div>
+        <h3>Gratis Selamanya</h3>
+        <p>Tanpa langganan, tanpa iklan, tanpa batasan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta">
+      <div class="cta-glow"></div>
+      <h2>Siap Jadi <span class="gradient-text">Lebih Produktif</span>?</h2>
+      <p>Bergabung dengan ribuan pengguna yang sudah merasakan kehebatan ALLTOOLS HUB.</p>
+      <button class="btn-primary btn-lg" id="ctaEnterBtn">
+        <span>Buka Aplikasi Sekarang →</span>
+      </button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 <b class="gradient-text">ALLTOOLS HUB</b> · Cosmic Edition · Made with ❤️
+  </footer>
+</div>
+
+<!-- ═══════════ APP SHELL ═══════════ -->
+<div id="app">
+  <div class="cosmic-bg"></div>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sb-brand">
+        <div class="brand-logo"><span class="logo-icon">✦</span></div>
+        <div class="brand-text">
+          <b>ALLTOOLS</b>
+          <small>COSMIC</small>
+        </div>
+      </div>
+      <div class="nav-section">MENU UTAMA</div>
+      <div class="nav-item active" data-view="dashboard"><span class="ico">🏠</span>Dashboard</div>
+      <div class="nav-item" data-view="all"><span class="ico">🔧</span>Semua Tools</div>
+      <div class="nav-item" data-view="favorites"><span class="ico">⭐</span>Favorit</div>
+      <div class="nav-item" data-view="history"><span class="ico">🕐</span>Riwayat</div>
+      <div class="nav-section">KATEGORI</div>
+      <div id="sidebarCats"></div>
+      <div class="nav-section">PENGATURAN</div>
+      <div class="nav-item" data-view="profile"><span class="ico">👤</span>Profil</div>
+      <div class="nav-item" data-view="settings"><span class="ico">⚙️</span>Pengaturan</div>
+      <div class="nav-item" data-view="help"><span class="ico">❓</span>Bantuan</div>
+      <div class="nav-item" data-view="about"><span class="ico">ℹ️</span>Tentang</div>
+      <div class="sb-footer">v8.0 · Cosmic Edition</div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Cari tools... (100+ tersedia)">
+          <kbd class="search-kbd">/</kbd>
+        </div>
+        <div class="topbar-actions">
+          <div style="position:relative">
+            <button class="icon-btn" id="notifBtn" title="Notifikasi">🔔</button>
+            <div class="dropdown-panel" id="notifPanel">
+              <div class="dp-head">Notifikasi</div>
+              <div id="notifList"></div>
+            </div>
+          </div>
+          <button class="icon-btn" id="themeBtn" title="Tema">☀️</button>
+          <button class="user-btn" id="userBtn" title="Profil">U</button>
+        </div>
+      </header>
+
+      <main class="main">
+        <!-- DASHBOARD -->
+        <section class="tool-view active" id="view-dashboard">
+          <div class="dash-hero">
+            <div class="dash-hero-glow"></div>
+            <div class="dash-hero-content">
+              <h2>Selamat datang di <span class="gradient-text">ALLTOOLS HUB</span> 👋</h2>
+              <p>Semua kebutuhan digital Anda — kalkulator, PDF, gambar, teks, content creator, developer tools — semua di satu tempat.</p>
+              <div class="dash-stats">
+                <div class="dstat"><b id="dashTotal">0</b><span>Tools</span></div>
+                <div class="dstat"><b id="dashVisitors">0</b><span>Pengunjung</span></div>
+                <div class="dstat"><b id="dashFav">0</b><span>Favorit</span></div>
+                <div class="dstat"><b id="dashUsed">0</b><span>Terpakai</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-lbl">
+            <span>🔥 Tools Populer</span>
+          </div>
+          <div class="tools-grid" id="popularGrid"></div>
+
+          <div class="section-lbl">
+            <span>✨ Tools Terbaru</span>
+          </div>
+          <div class="tools-grid" id="latestGrid"></div>
+
+          <div class="section-lbl">
+            <span>📂 Kategori Tools</span>
+          </div>
+          <div class="cats-grid" id="dashboardCats"></div>
+        </section>
+
+        <!-- ALL TOOLS -->
+        <section class="tool-view" id="view-all">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">🔧 Semua Tools</h2>
+              <div class="sub">Jelajahi semua 100+ tools</div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="chips" id="catFilter"></div>
+          </div>
+          <div class="tools-grid" id="allToolsGrid"></div>
+        </section>
+
+        <!-- FAVORITES -->
+        <section class="tool-view" id="view-favorites">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">⭐ Favorit Saya</h2>
+              <div class="sub">Tools yang Anda tandai</div>
+            </div>
+          </div>
+          <div class="tools-grid" id="favGrid"></div>
+        </section>
+
+        <!-- HISTORY -->
+        <section class="tool-view" id="view-history">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">🕐 Riwayat Penggunaan</h2>
+              <div class="sub">Tool yang baru Anda gunakan</div>
+            </div>
+          </div>
+          <div id="historyList"></div>
+        </section>
+
+        <!-- PROFILE -->
+        <section class="tool-view" id="view-profile">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">👤 Profil</h2>
+              <div class="sub">Kelola profil Anda</div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="profile-head">
+              <div id="profileAvatar" class="profile-avatar">U</div>
+              <div>
+                <div class="profile-name" id="profileName">User</div>
+                <div class="profile-email" id="profileEmail">Belum diatur</div>
+              </div>
+            </div>
+            <label>Nama</label>
+            <input type="text" id="profName" value="User">
+            <label style="margin-top:14px">Email</label>
+            <input type="email" id="profEmail" placeholder="email@contoh.com">
+            <div class="btn-row">
+              <button class="btn-primary" id="profSave">💾 Simpan Profil</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SETTINGS -->
+        <section class="tool-view" id="view-settings">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">⚙️ Pengaturan</h2>
+              <div class="sub">Sesuaikan preferensi Anda</div>
+            </div>
+          </div>
+          <div class="panel">
+            <label>Tema</label>
+            <select id="settingTheme">
+              <option value="light">☀️ Light Mode</option>
+              <option value="dark">🌙 Dark Mode</option>
+            </select>
+            <label style="margin-top:14px">Warna Teks</label>
+            <input type="color" id="settingTextColor" value="#0f172a">
+            <div class="btn-row">
+              <button class="btn-primary" id="settingsSave">💾 Simpan</button>
+              <button class="btn" id="settingsReset">🔄 Reset</button>
+            </div>
+          </div>
+          <div class="panel">
+            <h4 style="font-size:12px; font-weight:800; margin-bottom:14px; text-transform:uppercase; letter-spacing:.8px; color:var(--muted)">DATA & PRIVASI</h4>
+            <div class="btn-row">
+              <button class="btn" id="exportData">📥 Export Data</button>
+              <button class="btn danger" id="clearAllData">🗑️ Hapus Semua</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- HELP -->
+        <section class="tool-view" id="view-help">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">❓ Bantuan</h2>
+              <div class="sub">Panduan penggunaan</div>
+            </div>
+          </div>
+          <div class="panel">
+            <h4 style="font-size:12px; font-weight:800; margin-bottom:14px; text-transform:uppercase; letter-spacing:.8px; color:var(--muted)">CARA MENGGUNAKAN</h4>
+            <ol class="help-list">
+              <li>Pilih tools dari sidebar atau dashboard</li>
+              <li>Semua tools berjalan langsung di browser Anda</li>
+              <li>Data tidak pernah dikirim ke server — 100% privat</li>
+              <li>Gunakan ⭐ untuk menandai tools favorit</li>
+              <li>Progress bar menunjukkan persentase proses</li>
+              <li>Data tersimpan di localStorage browser Anda</li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="tool-view" id="view-about">
+          <div class="tool-head">
+            <div>
+              <h2 class="gradient-text">ℹ️ Tentang Kami</h2>
+              <div class="sub">Tentang ALLTOOLS HUB</div>
+            </div>
+          </div>
+          <div class="panel" style="text-align:center">
+            <div class="about-logo">✦</div>
+            <h3 class="about-title gradient-text">ALLTOOLS HUB</h3>
+            <p class="about-sub">Semua Kebutuhan Digital, Dalam Satu Tempat</p>
+            <p class="about-desc">
+              Platform alat digital serbaguna untuk pelajar, mahasiswa, kreator konten, developer, dan profesional. Semua tools berjalan lokal di browser Anda tanpa mengirim data ke server.
+            </p>
+            <div class="about-stats">
+              <div class="about-stat"><b class="gradient-text">100+</b><span>Tools</span></div>
+              <div class="about-stat"><b class="gradient-text">10</b><span>Kategori</span></div>
+              <div class="about-stat"><b class="gradient-text">100%</b><span>Gratis</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TOOL VIEW -->
+        <section class="tool-view" id="view-tool">
+          <div class="tool-head">
+            <button class="back-btn" data-back>← Kembali</button>
+            <div>
+              <h2 id="toolTitle" class="gradient-text">Tool</h2>
+              <div class="sub" id="toolSub">Subtitle</div>
+            </div>
+            <button class="fav-tool" id="toolFavBtn">☆</button>
+          </div>
+          <div id="toolContent"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
